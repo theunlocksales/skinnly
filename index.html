@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skinnly - Premium Hair & Skin Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <!-- WhatsApp Popup -->
+    <div class="whatsapp-popup" id="whatsappPopup">
+        <div class="popup-content">
+            <div class="popup-header">
+                <h3><i class="fab fa-whatsapp"></i> Chat with Skinnly Experts</h3>
+                <button class="close-popup" id="closePopup">&times;</button>
+            </div>
+            <div class="popup-body">
+                <p>Get personalized consultation for your hair & skin concerns</p>
+                <a href="https://wa.me/917995506555?text=Hi%20Skinnly%20Team,%20I%20would%20like%20to%20discuss%20my%20hair/skin%20concerns" 
+                   class="whatsapp-btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Start Chat Now
+                </a>
+                <p class="popup-note"><i class="fas fa-clock"></i> Typically replies within 15 minutes</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Animation -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-circle"></div>
+                <div class="logo-text">Skinnly</div>
+            </div>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <div class="logo-icon">S</div>
+                        <span class="logo-text">Skinnly</span>
+                    </a>
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item active"><a href="index.html">Home</a></li>
+                        <li class="nav-item"><a href="pages/hair.html">Hair Care</a></li>
+                        <li class="nav-item"><a href="pages/skin.html">Skin Care</a></li>
+                        <li class="nav-item"><a href="pages/booking.html">Consultation</a></li>
+                        <li class="nav-item"><a href="pages/products.html">Products</a></li>
+                        <li class="nav-item"><a href="pages/about.html">About</a></li>
+                        <li class="nav-item"><a href="pages/contact.html">Contact</a></li>
+                    </ul>
+                    
+                    <div class="nav-actions">
+                        <a href="pages/consultation.html" class="btn-primary">Book Now</a>
+                        <div class="cart-icon" id="cartIcon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h6 class="subtitle animate-fade-in">PREMIUM HAIR & SKIN SOLUTIONS</h6>
+                    <h1 class="title animate-slide-up">Science-Backed Treatments for <span class="highlight">Confident You</span></h1>
+                    <p class="description animate-slide-up delay-1">Personalized hair and skin care plans developed by dermatologists. Get effective treatments delivered to your doorstep.</p>
+                    
+                    <div class="hero-buttons animate-slide-up delay-2">
+                        <a href="pages/booking.html" class="btn-primary">Start Free Assessment</a>
+                        <a href="pages/products.html" class="btn-secondary">Shop Products <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="hero-stats animate-fade-in delay-3">
+                        <div class="stat">
+                            <h3>10,000+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat">
+                            <h3>98%</h3>
+                            <p>Success Rate</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Expert Dermatologists</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image animate-slide-right">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1556228578-9c360e1d8d34?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Skinnly Treatment">
+                        <div class="floating-badge">
+                            <i class="fas fa-award"></i>
+                            <span>Certified Experts</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="wave-divider">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h6 class="section-subtitle">WHY CHOOSE SKINNLY</h6>
+                <h2 class="section-title">Personalized Care Journey</h2>
+                <p class="section-description">We combine medical expertise with convenience for your hair and skin wellness</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card animate-scale-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Expert Consultation</h3>
+                    <p>One-on-one sessions with certified dermatologists specialized in hair and skin conditions.</p>
+                </div>
+                
+                <div class="feature-card animate-scale-up delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>Customized Medicines</h3>
+                    <p>Personalized treatment plans with medications formulated specifically for your needs.</p>
+                </div>
+                
+                <div class="feature-card animate-scale-up delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Doorstep Delivery</h3>
+                    <p>Get your prescribed treatments delivered discreetly to your home across India.</p>
+                </div>
+                
+                <div class="feature-card animate-scale-up delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Progress Tracking</h3>
+                    <p>Monitor your improvement with our app and regular follow-ups from our experts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hair & Skin Solutions -->
+    <section class="solutions">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h6 class="section-subtitle">COMPREHENSIVE SOLUTIONS</h6>
+                <h2 class="section-title">Treatments for Every Concern</h2>
+            </div>
+            
+            <div class="solutions-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="hair">Hair Care</button>
+                    <button class="tab-button" data-tab="skin">Skin Care</button>
+                    <button class="tab-button" data-tab="products">Wellness Products</button>
+                </div>
+                
+                <div class="tab-content">
+                    <div class="tab-pane active" id="hair-tab">
+                        <div class="solution-content">
+                            <div class="solution-info">
+                                <h3>Advanced Hair Restoration</h3>
+                                <p>Combat hair loss with our scientifically-proven treatments for conditions like:</p>
+                                <ul class="solution-list">
+                                    <li><i class="fas fa-check-circle"></i> Androgenetic Alopecia (Genetic Hair Loss)</li>
+                                    <li><i class="fas fa-check-circle"></i> Alopecia Areata</li>
+                                    <li><i class="fas fa-check-circle"></i> Telogen Effluvium (Stress-related Hair Fall)</li>
+                                    <li><i class="fas fa-check-circle"></i> Dandruff & Scalp Conditions</li>
+                                    <li><i class="fas fa-check-circle"></i> Hair Thinning & Breakage</li>
+                                </ul>
+                                <a href="pages/hair.html" class="btn-primary">Explore Hair Solutions</a>
+                            </div>
+                            <div class="solution-image">
+                                <img src="https://images.unsplash.com/photo-1596703923538-b6d4bb0a44ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hair Treatment">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="skin-tab">
+                        <!-- Skin content will be loaded via JavaScript -->
+                    </div>
+                    
+                    <div class="tab-pane" id="products-tab">
+                        <!-- Products content will be loaded via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Process -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h6 class="section-subtitle">HOW IT WORKS</h6>
+                <h2 class="section-title">Simple 4-Step Process</h2>
+            </div>
+            
+            <div class="process-steps">
+                <div class="step animate-slide-up">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Complete Assessment</h3>
+                    <p>Answer detailed questions about your hair/skin condition, lifestyle, and medical history.</p>
+                </div>
+                
+                <div class="step animate-slide-up delay-1">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Doctor Review</h3>
+                    <p>Our dermatologists analyze your case and create a personalized treatment plan.</p>
+                </div>
+                
+                <div class="step animate-slide-up delay-2">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-prescription-bottle-alt"></i>
+                    </div>
+                    <h3>Get Custom Medicines</h3>
+                    <p>Receive your prescribed formulations delivered to your doorstep.</p>
+                </div>
+                
+                <div class="step animate-slide-up delay-3">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Track Progress</h3>
+                    <p>Regular follow-ups and adjustments to ensure optimal results.</p>
+                </div>
+            </div>
+            
+            <div class="process-cta animate-fade-in">
+                <a href="pages/consultation.html" class="btn-primary">Start Your Journey Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Showcase -->
+    <section class="products-showcase">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h6 class="section-subtitle">OUR FORMULATIONS</h6>
+                <h2 class="section-title">Science-Backed Products</h2>
+                <p class="section-description">Developed by dermatologists for visible results</p>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+            
+            <div class="products-cta animate-fade-in">
+                <a href="pages/products.html" class="btn-secondary">View All Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h6 class="section-subtitle">SUCCESS STORIES</h6>
+                <h2 class="section-title">Trusted by Thousands</h2>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <!-- Testimonials will be loaded via JavaScript -->
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-prev" id="prevTestimonial"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-next" id="nextTestimonial"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Preview -->
+    <section class="faq-preview">
+        <div class="container">
+            <div class="faq-content">
+                <div class="faq-info animate-slide-left">
+                    <h6 class="section-subtitle">HAVE QUESTIONS?</h6>
+                    <h2 class="section-title">Common Concerns Answered</h2>
+                    <p>Get clarity on common hair and skin concerns from our experts.</p>
+                    
+                    <div class="faq-categories">
+                        <a href="pages/faq.html?category=hair" class="faq-category">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Hair Care FAQs</span>
+                        </a>
+                        <a href="pages/faq.html?category=skin" class="faq-category">
+                            <i class="fas fa-spa"></i>
+                            <span>Skin Care FAQs</span>
+                        </a>
+                        <a href="pages/faq.html?category=treatment" class="faq-category">
+                            <i class="fas fa-prescription-bottle-alt"></i>
+                            <span>Treatment FAQs</span>
+                        </a>
+                    </div>
+                    
+                    <a href="pages/faq.html" class="btn-primary">View All FAQs</a>
+                </div>
+                
+                <div class="faq-questions animate-slide-right">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How long does it take to see results?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Most patients notice improvements within 4-8 weeks, with optimal results visible after 3-6 months of consistent treatment.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Are the consultations with real dermatologists?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, all consultations are conducted by certified dermatologists with minimum 5 years of experience in treating hair and skin conditions.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Is the treatment safe and FDA-approved?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>All medications are prepared in licensed pharmacies using FDA-approved ingredients and are prescribed based on your specific condition.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content animate-fade-in">
+                <h2>Ready for Healthier Hair & Skin?</h2>
+                <p>Take the first step towards confidence with personalized treatment plans</p>
+                <div class="cta-buttons">
+                    <a href="pages/booking.html" class="btn-primary">Start Free Assessment</a>
+                    <a href="pages/consultation.html" class="btn-secondary">Book Direct Consultation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">S</div>
+                        <span class="logo-text">Skinnly</span>
+                    </div>
+                    <p class="footer-description">Science-backed hair and skin solutions delivered to your doorstep.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/hair.html">Hair Care</a></li>
+                        <li><a href="pages/skin.html">Skin Care</a></li>
+                        <li><a href="pages/products.html">Products</a></li>
+                        <li><a href="pages/about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="pages/booking.html">Online Consultation</a></li>
+                        <li><a href="pages/consultation.html">Direct Booking</a></li>
+                        <li><a href="pages/products.html">Medicine Store</a></li>
+                        <li><a href="pages/faq.html">FAQs</a></li>
+                        <li><a href="pages/contact.html">Contact Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Wellness Street, Indore, MP 452001</li>
+                        <li><i class="fas fa-phone"></i> +91 7995506555</li>
+                        <li><i class="fas fa-envelope"></i> care@skinnly.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9AM-8PM, Sun: 10AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <a href="pages/privacy.html">Privacy Policy</a>
+                    <a href="pages/terms.html">Terms of Use</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+                <p class="copyright">© 2023 Skinnly. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <!-- Cart items will be loaded here -->
+            <div class="empty-cart" id="emptyCart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">₹0</span>
+            </div>
+            <button class="btn-primary checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
